@@ -1,0 +1,1 @@
+# 18.-Find-minimum-element-and-its-index
